@@ -279,4 +279,5 @@ For conceptual DevOps questions, Gemini answers directly. For supported diagnost
 - [`docs/LOCAL_SETUP.md`](docs/LOCAL_SETUP.md) — native local execution
 - [`docs/DOCKER_COMPOSE.md`](docs/DOCKER_COMPOSE.md) — Docker Compose execution
 - [`docs/TOOLS.md`](docs/TOOLS.md) — read-only tool behavior and boundaries
-# voiceops
+
+# VoiceOps
